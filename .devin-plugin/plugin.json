@@ -3,7 +3,7 @@
   "displayName": "Devin Media (Audio & Video)",
   "version": "0.1.0",
   "description": "Extract sampled video keyframes, ffprobe metadata, and audio transcripts from local media files for multimodal Devin sessions",
-  "shortDescription": "Inspect local audio and video files in Devin CLI",
+  "shortDescription": "Local audio and video ingest",
   "setup": {
     "notice": "Requires ffmpeg and ffprobe installed locally on PATH.",
     "steps": [
