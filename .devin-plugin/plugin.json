@@ -1,8 +1,9 @@
 {
   "name": "devin-media-mcp",
+  "displayName": "Devin Media (Audio & Video)",
   "version": "0.1.0",
-  "shortDescription": "Inspect local audio and video files in Devin CLI",
   "description": "Extract sampled video keyframes, ffprobe metadata, and audio transcripts from local media files for multimodal Devin sessions",
+  "shortDescription": "Inspect local audio and video files in Devin CLI",
   "setup": {
     "notice": "Requires ffmpeg and ffprobe installed locally on PATH.",
     "steps": [
@@ -10,6 +11,9 @@
       "Install devin-media-mcp (pip install git+https://github.com/sumoward/devin-media-mcp.git)."
     ]
   },
+  "homepage": "https://github.com/sumoward/devin-media-mcp",
+  "repository": "https://github.com/sumoward/devin-media-mcp",
+  "platforms": ["local"],
   "mcpServers": {
     "devin-media": {
       "command": "devin-media-mcp"
