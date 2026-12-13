@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devin-media-mcp"
+version = "0.1.0"
+description = "Local MCP server for audio and video ingest (keyframes, metadata, audio extraction/transcription) in Devin CLI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Brian Ward", email = "brian.g.ward@gmail.com"}]
+keywords = ["devin", "mcp", "multimodal", "ffmpeg", "audio", "video"]
+
+[project.scripts]
+devin-media-mcp = "devin_media_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["devin_media_mcp*"]
