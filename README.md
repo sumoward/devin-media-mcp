@@ -21,3 +21,11 @@ pip install -e .
 ## Use as a Devin plugin
 
 This repository includes `.devin-plugin/plugin.json` and can be installed directly as a local/GitHub Devin plugin or wrapped in `CognitionAI/devin-marketplace` via `requiredPlugins` pinned to a commit SHA.
+
+## Documentation
+
+- [Wiki](https://github.com/sumoward/devin-media-mcp/wiki) — project notes and AI lessons learned. In-repo seed pages are under [`wiki/`](wiki/Home.md) until published to the GitHub wiki.
+- [Contributing](CONTRIBUTING.md)
+- [Security](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- Licence: MIT — see [`LICENSE`](LICENSE).
